@@ -40,7 +40,7 @@ export LD_LIBRARY_PATH
 
 export EDITOR=helix
 export GIT_EDITOR=$EDITOR
-export VISUAL=code
+export VISUAL=helix
 export PAGER=less
 
 if [[ is-mac ]]; then

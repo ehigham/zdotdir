@@ -9,14 +9,16 @@ romkatv/powerlevel10k   kind:fpath
 
 ## Zephyr
 mattmc3/zephyr path:plugins/confd
-mattmc3/zephyr path:plugins/string
-mattmc3/zephyr path:plugins/macos conditional:is-macos
+mattmc3/zephyr path:plugins/macos       conditional:is-macos
+mattmc3/zephyr path:plugins/homebrew    conditional:is-macos
 mattmc3/zephyr path:plugins/history
 mattmc3/zephyr path:plugins/directory
 mattmc3/zephyr path:plugins/color
 
 ## Misc
 $ZSH_CUSTOM path:plugins/broad
+$ZSH_CUSTOM path:plugins/claude
+$ZSH_CUSTOM path:plugins/pi
 $ZSH_CUSTOM path:plugins/pacman     conditional:is-arch-linux
 $ZSH_CUSTOM path:plugins/ssh-agent  conditional:is-arch-linux
 
@@ -28,9 +30,11 @@ ohmyzsh/ohmyzsh path:plugins/fancy-ctrl-z
 mattmc3/zephyr  path:plugins/editor
 
 ## Completions
-zsh-users/zsh-completions       kind:fpath path:src
+zsh-users/zsh-completions           kind:fpath path:src
 carlosedp/mill-zsh-completions
-mattmc3/zephyr                  path:plugins/completion
+mattmc3/zephyr                      path:plugins/completion
+ohmyzsh/ohmyzsh path:plugins/fnm    kind:defer
+ohmyzsh/ohmyzsh path:plugins/gh     kind:defer
 
 ## popular core plugins should be loaded at the end
 zsh-users/zsh-autosuggestions kind:defer

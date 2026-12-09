@@ -26,3 +26,10 @@ export PATH=$PATH:$XDG_DATA_HOME/npm/bin
 
 # z
 export _Z_DATA="$XDG_DATA_HOME/z"
+
+# claude
+export CLAUDE_CONFIG_DIR="$XDG_CONFIG_HOME/claude"
+
+# pi
+# export PI_CODING_AGENT_DIR="$XDG_CONFIG_HOME/pi"
+# export PI_CODING_AGENT_SESSION_DIR="$XDG_DATA_HOME/pi-sessions"
