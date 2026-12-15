@@ -21,6 +21,7 @@ $ZSH_CUSTOM path:plugins/claude
 $ZSH_CUSTOM path:plugins/pi
 $ZSH_CUSTOM path:plugins/pacman     conditional:is-arch-linux
 $ZSH_CUSTOM path:plugins/ssh-agent  conditional:is-arch-linux
+$ZSH_CUSTOM path:plugins/t3-code
 
 ## Syntax Highlighting
 zdharma-continuum/fast-syntax-highlighting kind:defer
